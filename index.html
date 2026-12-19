@@ -4,365 +4,220 @@
     <meta charset="UTF-8">
     <title>David Oladipupo | Computer Science Student</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- The page is already dark, so tell browsers not to auto-darken it (this keeps the white About panel white) -->
-    <meta name="color-scheme" content="dark">
-    <meta name="description" content="Portfolio of David Oladipupo, a Computer Science student at the University of North Texas interested in software engineering, data engineering, and cybersecurity.">
-    <meta name="theme-color" content="#050B1A">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#F3F6FA">
+    <meta name="description" content="Portfolio of David Oladipupo, a Computer Science senior at the University of North Texas looking for Summer 2027 internships in software engineering, data engineering, and cybersecurity.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="David Oladipupo | Computer Science Student">
     <meta property="og:description" content="Computer Science senior at UNT looking for Summer 2027 internships in software engineering, data engineering, and cybersecurity.">
     <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Serif:ital@1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%230A1440%22/><text x=%2232%22 y=%2243%22 font-size=%2630%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%238FD3FF%22>DO</text></svg>">
-    <link rel="stylesheet" href="./style.css"/>
-    <noscript><style>.reveal { opacity: 1; transform: none; filter: none; }</style></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Instrument+Serif:ital@1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="img/ridge.webp">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%230E1530%22/><text x=%2232%22 y=%2243%22 font-size=%2230%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%238FD3FF%22>DO</text></svg>">
+    <link rel="stylesheet" href="./style.css">
+    <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
     <a class="skip-link" href="#about">Skip to content</a>
 
-    <!-- Fixed navigation bar: hides when you scroll down, returns when you scroll up -->
     <nav id="navbar" class="nav" aria-label="Main">
         <div class="nav-inner">
             <a href="#top" class="logo" aria-label="Home">DO<span>.</span></a>
             <div class="nav-links">
-                <a class="nav-link" href="#about">About</a>
-                <a class="nav-link" href="#projects">Projects</a>
-                <a class="nav-link" href="#certifications">Certifications</a>
-                <a class="nav-link" href="#contact">Contact</a>
-                <a class="btn btn-ghost btn-small" href="Oladipupo_David.pdf" download="David_Oladipupo_Resume.pdf">Resume</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+                <a class="pill" href="Oladipupo_David.pdf" download="David_Oladipupo_Resume.pdf">Resume</a>
             </div>
         </div>
     </nav>
 
-    <!-- ================= HERO ================= -->
-    <header class="hero">
-        <div class="sky" aria-hidden="true"></div>
-        <div class="aurora aurora-1" aria-hidden="true"></div>
-        <div class="aurora aurora-2" aria-hidden="true"></div>
-        <div class="aurora aurora-3" aria-hidden="true"></div>
-        <div class="stars" aria-hidden="true"></div>
+    <!-- ============ HERO: scroll moves the layers at different speeds ============ -->
+    <header id="top" class="hero">
+        <div class="stage">
+            <div class="layer ridge" aria-hidden="true"><img src="img/ridge.webp" alt="" width="1584" height="672"></div>
+            <div class="layer snow" aria-hidden="true"><img src="img/snowfield.webp" alt="" width="1584" height="440"></div>
+            <div class="scrim" aria-hidden="true"></div>
 
-        <!-- Mountains, far to near -->
-        <svg class="mtn mtn-far" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-            <defs><linearGradient id="gfar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A62C2"/><stop offset="1" stop-color="#1B2A6E"/></linearGradient></defs>
-            <path fill="url(#gfar)" d="M0 250 L90 200 L170 232 L300 120 L390 205 L470 170 L600 250 L720 140 L830 215 L940 105 L1050 200 L1150 160 L1260 230 L1350 150 L1440 220 L1440 360 L0 360Z"/>
-            <path fill="#E2ECFF" opacity=".92" d="M300 120 L336 154 L317 142 L305 139 L288 137 L266 149Z M470 170 L506 192 L487 187 L475 189 L458 182 L436 185Z M720 140 L756 164 L737 158 L725 159 L708 158 L686 171Z M940 105 L976 136 L957 126 L945 124 L928 124 L906 139Z M1150 160 L1186 183 L1167 177 L1155 179 L1138 172 L1116 174Z M1350 150 L1386 178 L1367 169 L1355 169 L1338 167 L1316 180Z"/>
-        </svg>
-        <div class="mist mist-1" aria-hidden="true"></div>
-        <svg class="mtn mtn-mid" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-            <defs><linearGradient id="gmid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D4299"/><stop offset="1" stop-color="#0F1A4D"/></linearGradient></defs>
-            <path fill="url(#gmid)" d="M0 290 L110 230 L210 270 L340 180 L450 262 L560 205 L690 285 L800 190 L920 270 L1040 170 L1160 268 L1280 210 L1440 280 L1440 360 L0 360Z"/>
-            <path fill="#EEF4FF" opacity=".95" d="M340 180 L372 203 L355 197 L344 196 L330 193 L310 201Z M560 205 L592 224 L575 220 L564 222 L550 216 L530 221Z M800 190 L832 211 L815 205 L804 206 L790 205 L770 216Z M1040 170 L1072 196 L1055 188 L1044 186 L1030 185 L1010 195Z M1280 210 L1312 224 L1295 222 L1284 226 L1270 221 L1250 224Z"/>
-        </svg>
-        <div class="mist mist-2" aria-hidden="true"></div>
-        <svg class="mtn mtn-near" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-            <defs><linearGradient id="gnear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16246B"/><stop offset="1" stop-color="#070E26"/></linearGradient></defs>
-            <path fill="url(#gnear)" d="M0 330 L140 282 L260 318 L400 236 L520 312 L660 262 L780 325 L900 250 L1030 318 L1170 255 L1300 315 L1440 280 L1440 360 L0 360Z"/>
-            <path fill="#F6FAFF" d="M400 236 L427 253 L413 249 L404 250 L391 247 L374 251Z M660 262 L687 276 L673 274 L664 276 L651 270 L634 271Z M900 250 L927 264 L913 261 L904 264 L891 261 L874 266Z M1170 255 L1197 268 L1183 266 L1174 269 L1161 264 L1144 267Z"/>
-        </svg>
-
-        <div class="snow" aria-hidden="true"></div>
-
-        <div class="hero-inner">
-
-            <!-- Snowflake that draws itself -->
-            <div class="snowflake" aria-hidden="true">
-                <svg viewBox="-250 -250 500 500">
-                    <circle r="64"/>
-                    <circle class="ring-dash" r="236"/>
-                    <path pathLength="1" transform="rotate(0)" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path pathLength="1" transform="rotate(60)" style="--d:.25s" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path pathLength="1" transform="rotate(120)" style="--d:.5s" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path pathLength="1" transform="rotate(180)" style="--d:.75s" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path pathLength="1" transform="rotate(240)" style="--d:1s" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path pathLength="1" transform="rotate(300)" style="--d:1.25s" d="M0 0 L0 -190 M0 -60 L-34 -94 M0 -60 L34 -94 M0 -110 L-46 -156 M0 -110 L46 -156 M0 -190 L-20 -212 M0 -190 L20 -212"/>
-                    <path class="fine" pathLength="1" transform="rotate(30)" style="--d:1.6s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                    <path class="fine" pathLength="1" transform="rotate(90)" style="--d:1.7s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                    <path class="fine" pathLength="1" transform="rotate(150)" style="--d:1.8s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                    <path class="fine" pathLength="1" transform="rotate(210)" style="--d:1.9s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                    <path class="fine" pathLength="1" transform="rotate(270)" style="--d:2s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                    <path class="fine" pathLength="1" transform="rotate(330)" style="--d:2.1s" d="M0 -30 L-14 -44 M0 -30 L14 -44 M0 -140 L-18 -158 M0 -140 L18 -158"/>
-                </svg>
+            <div class="beat beat-1">
+                <div class="hero-top">
+                    <p class="kicker"><span>Computer Science senior</span><span>University of North Texas</span><span>Open to Summer 2027 internships</span></p>
+                    <h1 class="hero-name">David<br>Oladipupo</h1>
+                    <p class="hero-sub">Software, data <em>&amp; security.</em></p>
+                </div>
+                <nav class="index" aria-label="Sections">
+                    <a href="#about"><span>01</span>About</a>
+                    <a href="#projects"><span>02</span>Projects</a>
+                    <a href="#certifications"><span>03</span>Certifications</a>
+                    <a href="#contact"><span>04</span>Contact</a>
+                </nav>
             </div>
 
-            <div id="top" class="hero-content">
-                <div class="status-pill fade-up" style="--d:.1s">
-                    <span class="pulse-dot"></span>
-                    Open to Summer 2027 internships
-                </div>
+            <div class="beat beat-2" aria-hidden="true">
+                <p class="beat-line">I take messy problems<br>and make them <em>simple.</em></p>
+            </div>
 
-                <h1 class="hero-name" data-split>
-                    <span class="name-line">David</span>
-                    <span class="name-line name-line--cool">Oladipupo</span>
-                </h1>
-
-                <div class="roles fade-up" style="--d:1.3s">
-                    <div class="roles-window">
-                        <ul class="roles-list">
-                            <li>Computer science student.</li>
-                            <li>IT associate.</li>
-                            <li>Learning data engineering.</li>
-                            <li>ISC2 certified in cybersecurity.</li>
-                            <li>Computer science student.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <p class="hero-lead fade-up" style="--d:1.5s">
-                    I'm looking for internships in software engineering, data engineering, and cybersecurity. I take messy problems and make them simple.
-                </p>
-
-                <div class="hero-actions fade-up" style="--d:1.7s">
-                    <a class="btn btn-main" href="#projects">See my work
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </a>
+            <div class="beat beat-3">
+                <div class="status-pill"><span class="dot"></span>Open to Summer 2027 internships</div>
+                <p class="beat-lead">I'm looking for internships in software engineering, data engineering, and cybersecurity.</p>
+                <div class="actions">
+                    <a class="btn btn-main" href="#projects">See my work <span aria-hidden="true">→</span></a>
                     <a class="btn btn-ghost" href="#contact">Get in touch</a>
                 </div>
             </div>
 
-            <div class="scroll-cue fade-up" style="--d:2s" aria-hidden="true">
-                <div class="scroll-mouse"></div>
-                Scroll
-            </div>
+            <div class="scroll-cue" aria-hidden="true"><span></span>Scroll</div>
         </div>
     </header>
 
     <main>
-        <!-- ================= MARQUEE ================= -->
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track">
-                <div class="marquee-group">
-                    <span>Software engineering</span><span class="diamond"></span><span class="ice">Data engineering</span><span class="diamond"></span><span class="violet">Cybersecurity</span><span class="diamond"></span><span>Software engineering</span><span class="diamond"></span><span class="ice">Data engineering</span><span class="diamond"></span><span class="violet">Cybersecurity</span><span class="diamond"></span>
-                </div>
-                <div class="marquee-group">
-                    <span>Software engineering</span><span class="diamond"></span><span class="ice">Data engineering</span><span class="diamond"></span><span class="violet">Cybersecurity</span><span class="diamond"></span><span>Software engineering</span><span class="diamond"></span><span class="ice">Data engineering</span><span class="diamond"></span><span class="violet">Cybersecurity</span><span class="diamond"></span>
-                </div>
-            </div>
-        </div>
-
-        <!-- ================= ABOUT + SKILLS ================= -->
-        <section id="about" class="about">
-            <div class="orb orb-1" aria-hidden="true"></div>
-            <div class="orb orb-2" aria-hidden="true"></div>
+        <!-- ============ 01 ABOUT ============ -->
+        <section id="about" class="section">
+            <div class="sec-head reveal"><span class="num">01</span><span class="label">About</span><span class="rule"></span></div>
 
             <div class="about-grid">
                 <div class="about-copy reveal">
-                    <div class="eyebrow">About</div>
-                    <h2 class="section-title">Hi, I'm <em>David.</em></h2>
-                    <p>
-                        I'm a Computer Science senior at the University of North Texas with a 3.95 GPA. I've been admitted to UNT's MS in Data Engineering program, and I'm also working toward UNT's undergraduate cybersecurity certificate. I hold the ISC2 Certified in Cybersecurity (CC) certification.
-                    </p>
-                    <p>
-                        I work in IT at Prime Controls, where I deploy and support company laptops. I also built PowerShell scripts that cut laptop build time by about half.
-                    </p>
-                    <p>
-                        My projects include Python data apps and a C++ application. I build with AI coding tools, and my focus is directing the design and then understanding, testing, and debugging the code.
-                    </p>
+                    <h2 class="title">Hi, I'm <em>David.</em></h2>
+                    <p>I'm a Computer Science senior at the University of North Texas with a 3.95 GPA. I've been admitted to UNT's MS in Data Engineering program, and I'm also working toward UNT's undergraduate cybersecurity certificate. I hold the ISC2 Certified in Cybersecurity (CC) certification.</p>
+                    <p>I work in IT at Prime Controls, where I deploy and support company laptops. I also built PowerShell scripts that cut laptop build time by about half.</p>
+                    <p>My projects include Python data apps and a C++ application. I build with AI coding tools, and my focus is directing the design and then understanding, testing, and debugging the code.</p>
                 </div>
 
                 <dl class="facts reveal">
-                    <div class="fact"><dt>Studying</dt><dd>B.S. Computer Science, UNT</dd></div>
-                    <div class="fact"><dt>Next</dt><dd>MS in Data Engineering, UNT</dd></div>
-                    <div class="fact"><dt>Certified</dt><dd>ISC2 Certified in Cybersecurity</dd></div>
-                    <div class="fact"><dt>Working</dt><dd>IT Associate at Prime Controls</dd></div>
-                    <div class="fact"><dt>Looking for</dt><dd>Summer 2027 internships</dd></div>
+                    <div><dt>Studying</dt><dd>B.S. Computer Science, UNT</dd></div>
+                    <div><dt>Next</dt><dd>MS in Data Engineering, UNT</dd></div>
+                    <div><dt>Certified</dt><dd>ISC2 Certified in Cybersecurity</dd></div>
+                    <div><dt>Working</dt><dd>IT Associate at Prime Controls</dd></div>
+                    <div><dt>Looking for</dt><dd>Summer 2027 internships</dd></div>
                 </dl>
             </div>
 
-            <div id="skills" class="skills">
-                <div class="skills-inner reveal">
-                    <h3>Skills</h3>
-                    <div class="skills-grid">
-                        <div class="skill-group">
-                            <h4>Programming and tools</h4>
-                            <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">Git</span></div>
-                        </div>
-                        <div class="skill-group">
-                            <h4>Web</h4>
-                            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span></div>
-                        </div>
-                        <div class="skill-group">
-                            <h4>Data</h4>
-                            <div class="chips"><span class="chip">Pandas</span><span class="chip">Plotly</span><span class="chip">Streamlit</span></div>
-                        </div>
-                    </div>
-                </div>
+            <div class="skills reveal">
+                <div class="skill-group"><h3>Programming and tools</h3><div class="chips"><span>Python</span><span>SQL</span><span>C++</span><span>Git</span></div></div>
+                <div class="skill-group"><h3>Web</h3><div class="chips"><span>HTML5</span><span>CSS3</span></div></div>
+                <div class="skill-group"><h3>Data</h3><div class="chips"><span>Pandas</span><span>Plotly</span><span>Streamlit</span></div></div>
             </div>
         </section>
 
-        <!-- ================= PROJECTS ================= -->
+        <!-- ============ 02 PROJECTS ============ -->
         <section id="projects" class="section">
-            <div class="section-head reveal">
-                <div class="section-head-text">
-                    <div class="eyebrow">Projects</div>
-                    <h2 class="section-title">Things I've <em>built.</em></h2>
+            <div class="sec-head reveal"><span class="num">02</span><span class="label">Projects</span><span class="rule"></span></div>
+            <div class="title-row reveal">
+                <h2 class="title">Things I've <em>built.</em></h2>
+                <p class="note">All of these were built with AI assistance. I led the design, then reviewed and tested the code.</p>
+            </div>
+
+            <article class="project reveal">
+                <div class="project-main">
+                    <span class="p-num">01 · Data visualization</span>
+                    <h3>Stock Trend Dashboard</h3>
+                    <div class="tags"><span>Python</span><span>Streamlit</span><span>Plotly</span><span>Pandas</span><span>yfinance</span></div>
+                    <div class="links">
+                        <a href="https://oladipupo-david-finance-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/oladipupo-david-gideon/stock-evaluation-dashboard" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <p class="wake">The live app sleeps when nobody has used it for a while. If you see a sleep screen, press the wake button and give it a minute.</p>
                 </div>
-                <p class="section-note">All of these were built with AI assistance. I led the design, then reviewed and tested the code.</p>
-            </div>
+                <div class="project-detail">
+                    <dl class="story">
+                        <div><dt>Goal</dt><dd>Make it quick to see whether a stock's price is trending up or down.</dd></div>
+                        <div><dt>My part</dt><dd>I decided what the dashboard shows and how the search works, then tested it. I fixed two bugs: a default ticker that wasn't in the list, and a false "Bearish" signal when data was missing.</dd></div>
+                        <div><dt>Result</dt><dd>Search about 5,300 Nasdaq-listed securities, or type any Yahoo Finance ticker. It shows a candlestick chart with 50-day and 200-day averages and a bullish or bearish signal.</dd></div>
+                    </dl>
+                    <ul class="stats">
+                        <li><strong>~5,300</strong><span>securities to search</span></li>
+                        <li><strong>5 yrs</strong><span>of price history</span></li>
+                        <li><strong>1 hr</strong><span>price data is saved</span></li>
+                    </ul>
+                </div>
+            </article>
 
-            <div class="project-list">
+            <article class="project reveal">
+                <div class="project-main">
+                    <span class="p-num">02 · Interactive calculator</span>
+                    <h3>Financial Growth Simulator</h3>
+                    <div class="tags"><span>Python</span><span>Streamlit</span><span>Pandas</span></div>
+                    <div class="links">
+                        <a href="https://oladipupo-david-compounder-app.streamlit.app/" target="_blank" rel="noopener noreferrer">Live simulator <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/oladipupo-david-gideon/my-compounder-app" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="project-detail">
+                    <dl class="story">
+                        <div><dt>Goal</dt><dd>Show how money grows over time with compound interest.</dd></div>
+                        <div><dt>My part</dt><dd>I chose the inputs and kept the app simple: three sliders and one chart.</dd></div>
+                        <div><dt>Result</dt><dd>You set the starting amount, the interest rate, and the years. It shows the final balance and a growth chart.</dd></div>
+                    </dl>
+                    <ul class="stats">
+                        <li><strong>3</strong><span>sliders</span></li>
+                        <li><strong>50 yrs</strong><span>longest time you can set</span></li>
+                        <li><strong>1</strong><span>growth chart</span></li>
+                    </ul>
+                </div>
+            </article>
 
-                <article class="card project-card reveal">
-                    <div class="project-main">
-                        <span class="card-kicker">01 · Data visualization</span>
-                        <h3>Stock Trend Dashboard</h3>
-                        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Pandas</span><span class="tag">yfinance</span></div>
-                        <div class="card-links">
-                            <a class="card-link" href="https://oladipupo-david-finance-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app <span aria-hidden="true">↗</span></a>
-                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/stock-evaluation-dashboard" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                        </div>
-                        <p class="project-wake">The live app sleeps when nobody has used it for a while. If you see a sleep screen, press the wake button and give it a minute.</p>
+            <article class="project reveal">
+                <div class="project-main">
+                    <span class="p-num">03 · Object-oriented programming</span>
+                    <h3>Library Management System</h3>
+                    <div class="tags"><span>C++</span><span>OOP</span><span>File I/O</span></div>
+                    <div class="links">
+                        <a href="https://github.com/oladipupo-david-gideon/Library-Loan-Management-Project" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                     </div>
-                    <div class="project-detail">
-                        <dl class="project-story">
-                            <div><dt>Goal</dt><dd>Make it quick to see whether a stock's price is trending up or down.</dd></div>
-                            <div><dt>My part</dt><dd>I decided what the dashboard shows and how the search works, then tested it. I fixed two bugs: a default ticker that wasn't in the list, and a false "Bearish" signal when data was missing.</dd></div>
-                            <div><dt>Result</dt><dd>Search about 5,300 Nasdaq-listed securities, or type any Yahoo Finance ticker. It shows a candlestick chart with 50-day and 200-day averages and a bullish or bearish signal.</dd></div>
-                        </dl>
-                        <ul class="stats">
-                            <li><strong>~5,300</strong><span>securities to search</span></li>
-                            <li><strong>5 yrs</strong><span>of price history</span></li>
-                            <li><strong>1 hr</strong><span>price data is saved</span></li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="card project-card reveal">
-                    <div class="project-main">
-                        <span class="card-kicker">02 · Interactive calculator</span>
-                        <h3>Financial Growth Simulator</h3>
-                        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Pandas</span></div>
-                        <div class="card-links">
-                            <a class="card-link" href="https://oladipupo-david-compounder-app.streamlit.app/" target="_blank" rel="noopener noreferrer">Live simulator <span aria-hidden="true">↗</span></a>
-                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/my-compounder-app" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                    <div class="project-detail">
-                        <dl class="project-story">
-                            <div><dt>Goal</dt><dd>Show how money grows over time with compound interest.</dd></div>
-                            <div><dt>My part</dt><dd>I chose the inputs and kept the app simple: three sliders and one chart.</dd></div>
-                            <div><dt>Result</dt><dd>You set the starting amount, the interest rate, and the years. It shows the final balance and a growth chart.</dd></div>
-                        </dl>
-                        <ul class="stats">
-                            <li><strong>3</strong><span>sliders</span></li>
-                            <li><strong>50 yrs</strong><span>longest time you can set</span></li>
-                            <li><strong>1</strong><span>growth chart</span></li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="card project-card reveal">
-                    <div class="project-main">
-                        <span class="card-kicker">03 · Object-oriented programming</span>
-                        <h3>Library Management System</h3>
-                        <div class="tags"><span class="tag">C++</span><span class="tag">OOP</span><span class="tag">File I/O</span></div>
-                        <div class="card-links">
-                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/Library-Loan-Management-Project" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                    <div class="project-detail">
-                        <dl class="project-story">
-                            <div><dt>Goal</dt><dd>Practice object-oriented design in C++ with a class project.</dd></div>
-                            <div><dt>My part</dt><dd>I planned the design: one base class for library items, with books, CDs, and DVDs built on top of it.</dd></div>
-                            <div><dt>Result</dt><dd>A console app that saves its data to files, so everything is still there the next time you run it.</dd></div>
-                        </dl>
-                        <ul class="stats">
-                            <li><strong>358</strong><span>sample items</span></li>
-                            <li><strong>250</strong><span>sample loans</span></li>
-                            <li><strong>241</strong><span>sample patrons</span></li>
-                        </ul>
-                    </div>
-                </article>
-
-            </div>
+                </div>
+                <div class="project-detail">
+                    <dl class="story">
+                        <div><dt>Goal</dt><dd>Practice object-oriented design in C++ with a class project.</dd></div>
+                        <div><dt>My part</dt><dd>I planned the design: one base class for library items, with books, CDs, and DVDs built on top of it.</dd></div>
+                        <div><dt>Result</dt><dd>A console app that saves its data to files, so everything is still there the next time you run it.</dd></div>
+                    </dl>
+                    <ul class="stats">
+                        <li><strong>358</strong><span>sample items</span></li>
+                        <li><strong>250</strong><span>sample loans</span></li>
+                        <li><strong>241</strong><span>sample patrons</span></li>
+                    </ul>
+                </div>
+            </article>
         </section>
 
-        <!-- ================= CERTIFICATIONS ================= -->
-        <section id="certifications" class="section section-certs">
-            <div class="section-head reveal">
-                <div class="section-head-text">
-                    <div class="eyebrow">Certifications</div>
-                    <h2 class="section-title">Certifications <em>&amp; learning.</em></h2>
-                </div>
-            </div>
+        <!-- ============ 03 CERTIFICATIONS ============ -->
+        <section id="certifications" class="section">
+            <div class="sec-head reveal"><span class="num">03</span><span class="label">Certifications</span><span class="rule"></span></div>
+            <h2 class="title reveal">Certifications <em>&amp; learning.</em></h2>
 
-            <ul class="cert-list reveal">
-                    <li class="cert-row">
-                        <span class="badge">Google</span>
-                        <div class="cert-text"><h3>Google AI Professional Certificate<span class="new-tag">New</span></h3><p>Issued by Google on Coursera | Dec 2026</p></div>
-                        <a class="card-link" href="https://coursera.org/share/e4e133491ef02c4755153f4f032c1fda" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Google AI Professional Certificate">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">ISC2</span>
-                        <div class="cert-text"><h3>Certified in Cybersecurity (CC)</h3><p>Issued by ISC2 | Apr 2026</p></div>
-                        <a class="card-link" href="https://www.credly.com/badges/a4d19f61-f8c3-452e-aa62-d19b1aa61a62/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Certified in Cybersecurity (CC)">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">IBM</span>
-                        <div class="cert-text"><h3>Tools for Data Science</h3><p>Issued by IBM | Mar 2026</p></div>
-                        <a class="card-link" href="https://www.coursera.org/account/accomplishments/verify/Y0WDCATG6MHN" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Tools for Data Science">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">IBM</span>
-                        <div class="cert-text"><h3>Data Science Methodology</h3><p>Issued by IBM | Dec 2025</p></div>
-                        <a class="card-link" href="https://coursera.org/share/e3df8cf42f4e23904b19aaa6e8632f0a" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Data Science Methodology">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">IBM</span>
-                        <div class="cert-text"><h3>Python for Data Science, AI &amp; Development</h3><p>Issued by IBM | Dec 2025</p></div>
-                        <a class="card-link" href="https://coursera.org/share/2f6354397455fcbb04be5a930eeac37e" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Python for Data Science, AI &amp; Development">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">IBM</span>
-                        <div class="cert-text"><h3>What is Data Science?</h3><p>Issued by IBM | Nov 2025</p></div>
-                        <a class="card-link" href="https://coursera.org/share/41a7edd04a6fbeabdcb8b8c10e1b9891" target="_blank" rel="noopener noreferrer" aria-label="Show credential: What is Data Science?">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">Meta</span>
-                        <div class="cert-text"><h3>Introduction to Front-End Development</h3><p>Issued by Meta | Oct 2025</p></div>
-                        <a class="card-link" href="https://coursera.org/share/071cd71a0acc00c69099a80418daa6b3" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Front-End Development">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
-                    <li class="cert-row">
-                        <span class="badge">Meta</span>
-                        <div class="cert-text"><h3>Introduction to Back-End Development</h3><p>Issued by Meta | Oct 2025</p></div>
-                        <a class="card-link" href="https://coursera.org/share/c8f4ad6bbad079f80aa49707b6d2d2cc" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Back-End Development">Credential <span aria-hidden="true">↗</span></a>
-                    </li>
+            <ul class="certs reveal">
+                <li><span class="badge">Google</span><div><h3>Google AI Professional Certificate <span class="new">New</span></h3><p>Issued by Google on Coursera | Dec 2026</p></div><a href="https://coursera.org/share/e4e133491ef02c4755153f4f032c1fda" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Google AI Professional Certificate">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">ISC2</span><div><h3>Certified in Cybersecurity (CC)</h3><p>Issued by ISC2 | Apr 2026</p></div><a href="https://www.credly.com/badges/a4d19f61-f8c3-452e-aa62-d19b1aa61a62/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Certified in Cybersecurity">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">IBM</span><div><h3>Tools for Data Science</h3><p>Issued by IBM | Mar 2026</p></div><a href="https://www.coursera.org/account/accomplishments/verify/Y0WDCATG6MHN" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Tools for Data Science">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">IBM</span><div><h3>Data Science Methodology</h3><p>Issued by IBM | Dec 2025</p></div><a href="https://coursera.org/share/e3df8cf42f4e23904b19aaa6e8632f0a" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Data Science Methodology">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">IBM</span><div><h3>Python for Data Science, AI &amp; Development</h3><p>Issued by IBM | Dec 2025</p></div><a href="https://coursera.org/share/2f6354397455fcbb04be5a930eeac37e" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Python for Data Science, AI and Development">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">IBM</span><div><h3>What is Data Science?</h3><p>Issued by IBM | Nov 2025</p></div><a href="https://coursera.org/share/41a7edd04a6fbeabdcb8b8c10e1b9891" target="_blank" rel="noopener noreferrer" aria-label="Show credential: What is Data Science?">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">Meta</span><div><h3>Introduction to Front-End Development</h3><p>Issued by Meta | Oct 2025</p></div><a href="https://coursera.org/share/071cd71a0acc00c69099a80418daa6b3" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Front-End Development">Credential <span aria-hidden="true">↗</span></a></li>
+                <li><span class="badge">Meta</span><div><h3>Introduction to Back-End Development</h3><p>Issued by Meta | Oct 2025</p></div><a href="https://coursera.org/share/c8f4ad6bbad079f80aa49707b6d2d2cc" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Back-End Development">Credential <span aria-hidden="true">↗</span></a></li>
             </ul>
         </section>
 
-        <!-- ================= CONTACT ================= -->
+        <!-- ============ 04 CONTACT ============ -->
         <section id="contact" class="contact">
-            <div class="blob blob-1" aria-hidden="true"></div>
-            <div class="blob blob-2" aria-hidden="true"></div>
-
-            <div class="contact-inner">
-                <div class="eyebrow reveal">Contact</div>
-                <h2 class="reveal">Let's connect.</h2>
+            <div class="contact-bg" aria-hidden="true"><img src="img/ridge.webp" alt="" loading="lazy" width="1584" height="672"></div>
+            <div class="section contact-inner">
+                <div class="sec-head reveal"><span class="num">04</span><span class="label">Contact</span><span class="rule"></span></div>
+                <h2 class="big reveal">Let's connect.</h2>
                 <p class="reveal">I'm looking for Summer 2027 internships in software engineering, data engineering, or cybersecurity. I'm a senior at UNT and I've been admitted to UNT's MS in Data Engineering program.</p>
                 <div class="contact-actions reveal">
-                    <a class="btn btn-main" href="mailto:DavidOladipupo@my.unt.edu">Get in touch
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </a>
+                    <a class="btn btn-main" href="mailto:DavidOladipupo@my.unt.edu">Get in touch <span aria-hidden="true">→</span></a>
                     <a class="btn btn-ghost" href="Oladipupo_David.pdf" download="David_Oladipupo_Resume.pdf">Download resume</a>
-                    <div class="social-links">
-                        <a class="social" href="https://www.linkedin.com/in/david-oladipupo-gideon/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-                        <a class="social" href="https://github.com/oladipupo-david-gideon" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                    </div>
+                    <a class="ext" href="https://www.linkedin.com/in/david-oladipupo-gideon/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a class="ext" href="https://github.com/oladipupo-david-gideon" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
+                <p class="email reveal">DavidOladipupo@my.unt.edu</p>
             </div>
-
-            <!-- Frozen horizon -->
-            <svg class="horizon" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-                <defs><linearGradient id="gfoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2C86"/><stop offset="1" stop-color="#070E26"/></linearGradient></defs>
-                <path fill="url(#gfoot)" d="M0 330 L140 282 L260 318 L400 236 L520 312 L660 262 L780 325 L900 250 L1030 318 L1170 255 L1300 315 L1440 280 L1440 360 L0 360Z"/>
-                <path fill="#F6FAFF" d="M400 236 L427 253 L413 249 L404 250 L391 247 L374 251Z M660 262 L687 276 L673 274 L664 276 L651 270 L634 271Z M900 250 L927 264 L913 261 L904 264 L891 261 L874 266Z M1170 255 L1197 268 L1183 266 L1174 269 L1161 264 L1144 267Z"/>
-            </svg>
-
             <footer class="footer">
                 <span>&copy; 2026 David Oladipupo.</span>
-                <a class="nav-link" href="#top">Back to top ↑</a>
+                <a href="#top">Back to top ↑</a>
             </footer>
         </section>
     </main>
