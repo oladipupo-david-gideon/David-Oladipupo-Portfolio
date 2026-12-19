@@ -7,6 +7,11 @@
     <!-- The page is already dark, so tell browsers not to auto-darken it (this keeps the white About panel white) -->
     <meta name="color-scheme" content="dark">
     <meta name="description" content="Portfolio of David Oladipupo, a Computer Science student at the University of North Texas interested in software engineering, data engineering, and cybersecurity.">
+    <meta name="theme-color" content="#050B1A">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="David Oladipupo | Computer Science Student">
+    <meta property="og:description" content="Computer Science senior at UNT looking for Summer 2027 internships in software engineering, data engineering, and cybersecurity.">
+    <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Serif:ital@1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -194,40 +199,80 @@
                     <div class="eyebrow">Projects</div>
                     <h2 class="section-title">Things I've <em>built.</em></h2>
                 </div>
-                <p class="section-note">All of these were built with AI coding assistance. I led the design and feature decisions, then reviewed and tested the code.</p>
+                <p class="section-note">All of these were built with AI assistance. I led the design, then reviewed and tested the code.</p>
             </div>
 
-            <div class="grid">
+            <div class="project-list">
 
                 <article class="card project-card reveal">
-                    <span class="card-kicker">01 · Data visualization</span>
-                    <h3>Stock Trend Dashboard</h3>
-                    <p>A Streamlit dashboard for exploring stock price trends. Search about 5,300 Nasdaq-listed securities by symbol or company name, or enter any Yahoo Finance ticker. It shows five years of price history as a candlestick chart with 50-day and 200-day moving averages and a bullish or bearish indicator.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Pandas</span><span class="tag">yfinance</span></div>
-                    <div class="card-links">
-                        <a class="card-link" href="https://oladipupo-david-finance-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app <span aria-hidden="true">↗</span></a>
-                        <a class="card-link" href="https://github.com/oladipupo-david-gideon/stock-evaluation-dashboard" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <div class="project-main">
+                        <span class="card-kicker">01 · Data visualization</span>
+                        <h3>Stock Trend Dashboard</h3>
+                        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Pandas</span><span class="tag">yfinance</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://oladipupo-david-finance-dashboard.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app <span aria-hidden="true">↗</span></a>
+                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/stock-evaluation-dashboard" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <p class="project-wake">The live app sleeps when nobody has used it for a while. If you see a sleep screen, press the wake button and give it a minute.</p>
+                    </div>
+                    <div class="project-detail">
+                        <dl class="project-story">
+                            <div><dt>Goal</dt><dd>Make it quick to see whether a stock's price is trending up or down.</dd></div>
+                            <div><dt>My part</dt><dd>I decided what the dashboard shows and how the search works, then tested it. I fixed two bugs: a default ticker that wasn't in the list, and a false "Bearish" signal when data was missing.</dd></div>
+                            <div><dt>Result</dt><dd>Search about 5,300 Nasdaq-listed securities, or type any Yahoo Finance ticker. It shows a candlestick chart with 50-day and 200-day averages and a bullish or bearish signal.</dd></div>
+                        </dl>
+                        <ul class="stats">
+                            <li><strong>~5,300</strong><span>securities to search</span></li>
+                            <li><strong>5 yrs</strong><span>of price history</span></li>
+                            <li><strong>1 hr</strong><span>price data is saved</span></li>
+                        </ul>
                     </div>
                 </article>
 
                 <article class="card project-card reveal">
-                    <span class="card-kicker">02 · Interactive calculator</span>
-                    <h3>Financial Growth Simulator</h3>
-                    <p>A compound-interest calculator built with Python and Streamlit. Sliders set the starting amount, the interest rate, and the time (up to 50 years). The app then shows the final balance and a growth chart.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Pandas</span></div>
-                    <div class="card-links">
-                        <a class="card-link" href="https://oladipupo-david-compounder-app.streamlit.app/" target="_blank" rel="noopener noreferrer">Live simulator <span aria-hidden="true">↗</span></a>
-                        <a class="card-link" href="https://github.com/oladipupo-david-gideon/my-compounder-app" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <div class="project-main">
+                        <span class="card-kicker">02 · Interactive calculator</span>
+                        <h3>Financial Growth Simulator</h3>
+                        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Pandas</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://oladipupo-david-compounder-app.streamlit.app/" target="_blank" rel="noopener noreferrer">Live simulator <span aria-hidden="true">↗</span></a>
+                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/my-compounder-app" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                    <div class="project-detail">
+                        <dl class="project-story">
+                            <div><dt>Goal</dt><dd>Show how money grows over time with compound interest.</dd></div>
+                            <div><dt>My part</dt><dd>I chose the inputs and kept the app simple: three sliders and one chart.</dd></div>
+                            <div><dt>Result</dt><dd>You set the starting amount, the interest rate, and the years. It shows the final balance and a growth chart.</dd></div>
+                        </dl>
+                        <ul class="stats">
+                            <li><strong>3</strong><span>sliders</span></li>
+                            <li><strong>50 yrs</strong><span>longest time you can set</span></li>
+                            <li><strong>1</strong><span>growth chart</span></li>
+                        </ul>
                     </div>
                 </article>
 
                 <article class="card project-card reveal">
-                    <span class="card-kicker">03 · Object-oriented programming</span>
-                    <h3>Library Management System</h3>
-                    <p>A console C++ app for managing library items. It uses inheritance and polymorphism to handle books, CDs, and DVDs, and file I/O so the data is still there the next time you run it.</p>
-                    <div class="tags"><span class="tag">C++</span><span class="tag">OOP</span><span class="tag">File I/O</span></div>
-                    <div class="card-links">
-                        <a class="card-link" href="https://github.com/oladipupo-david-gideon/Library-Loan-Management-Project" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <div class="project-main">
+                        <span class="card-kicker">03 · Object-oriented programming</span>
+                        <h3>Library Management System</h3>
+                        <div class="tags"><span class="tag">C++</span><span class="tag">OOP</span><span class="tag">File I/O</span></div>
+                        <div class="card-links">
+                            <a class="card-link" href="https://github.com/oladipupo-david-gideon/Library-Loan-Management-Project" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                    <div class="project-detail">
+                        <dl class="project-story">
+                            <div><dt>Goal</dt><dd>Practice object-oriented design in C++ with a class project.</dd></div>
+                            <div><dt>My part</dt><dd>I planned the design: one base class for library items, with books, CDs, and DVDs built on top of it.</dd></div>
+                            <div><dt>Result</dt><dd>A console app that saves its data to files, so everything is still there the next time you run it.</dd></div>
+                        </dl>
+                        <ul class="stats">
+                            <li><strong>358</strong><span>sample items</span></li>
+                            <li><strong>250</strong><span>sample loans</span></li>
+                            <li><strong>241</strong><span>sample patrons</span></li>
+                        </ul>
                     </div>
                 </article>
 
@@ -243,65 +288,48 @@
                 </div>
             </div>
 
-            <div class="grid grid-certs">
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">Google</span><span class="new-tag">New</span></div>
-                    <h3>Google AI Professional Certificate</h3>
-                    <p>Issued by Google on Coursera | Dec 2026</p>
-                    <div><a class="card-link" href="https://coursera.org/share/e4e133491ef02c4755153f4f032c1fda" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">ISC2</span></div>
-                    <h3>Certified in Cybersecurity (CC)</h3>
-                    <p>Issued by ISC2 | Apr 2026</p>
-                    <div><a class="card-link" href="https://www.credly.com/badges/a4d19f61-f8c3-452e-aa62-d19b1aa61a62/linked_in_profile" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">IBM</span></div>
-                    <h3>Tools for Data Science</h3>
-                    <p>Issued by IBM | Mar 2026</p>
-                    <div><a class="card-link" href="https://www.coursera.org/account/accomplishments/verify/Y0WDCATG6MHN" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">IBM</span></div>
-                    <h3>Data Science Methodology</h3>
-                    <p>Issued by IBM | Dec 2025</p>
-                    <div><a class="card-link" href="https://coursera.org/share/e3df8cf42f4e23904b19aaa6e8632f0a" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">IBM</span></div>
-                    <h3>Python for Data Science, AI &amp; Development</h3>
-                    <p>Issued by IBM | Dec 2025</p>
-                    <div><a class="card-link" href="https://coursera.org/share/2f6354397455fcbb04be5a930eeac37e" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">IBM</span></div>
-                    <h3>What is Data Science?</h3>
-                    <p>Issued by IBM | Nov 2025</p>
-                    <div><a class="card-link" href="https://coursera.org/share/41a7edd04a6fbeabdcb8b8c10e1b9891" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">Meta</span></div>
-                    <h3>Introduction to Front-End Development</h3>
-                    <p>Issued by Meta | Oct 2025</p>
-                    <div><a class="card-link" href="https://coursera.org/share/071cd71a0acc00c69099a80418daa6b3" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-                <article class="card cert-card reveal">
-                    <div class="cert-top"><span class="badge">Meta</span></div>
-                    <h3>Introduction to Back-End Development</h3>
-                    <p>Issued by Meta | Oct 2025</p>
-                    <div><a class="card-link" href="https://coursera.org/share/c8f4ad6bbad079f80aa49707b6d2d2cc" target="_blank" rel="noopener noreferrer">Show credential <span aria-hidden="true">↗</span></a></div>
-                </article>
-
-            </div>
+            <ul class="cert-list reveal">
+                    <li class="cert-row">
+                        <span class="badge">Google</span>
+                        <div class="cert-text"><h3>Google AI Professional Certificate<span class="new-tag">New</span></h3><p>Issued by Google on Coursera | Dec 2026</p></div>
+                        <a class="card-link" href="https://coursera.org/share/e4e133491ef02c4755153f4f032c1fda" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Google AI Professional Certificate">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">ISC2</span>
+                        <div class="cert-text"><h3>Certified in Cybersecurity (CC)</h3><p>Issued by ISC2 | Apr 2026</p></div>
+                        <a class="card-link" href="https://www.credly.com/badges/a4d19f61-f8c3-452e-aa62-d19b1aa61a62/linked_in_profile" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Certified in Cybersecurity (CC)">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">IBM</span>
+                        <div class="cert-text"><h3>Tools for Data Science</h3><p>Issued by IBM | Mar 2026</p></div>
+                        <a class="card-link" href="https://www.coursera.org/account/accomplishments/verify/Y0WDCATG6MHN" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Tools for Data Science">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">IBM</span>
+                        <div class="cert-text"><h3>Data Science Methodology</h3><p>Issued by IBM | Dec 2025</p></div>
+                        <a class="card-link" href="https://coursera.org/share/e3df8cf42f4e23904b19aaa6e8632f0a" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Data Science Methodology">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">IBM</span>
+                        <div class="cert-text"><h3>Python for Data Science, AI &amp; Development</h3><p>Issued by IBM | Dec 2025</p></div>
+                        <a class="card-link" href="https://coursera.org/share/2f6354397455fcbb04be5a930eeac37e" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Python for Data Science, AI &amp; Development">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">IBM</span>
+                        <div class="cert-text"><h3>What is Data Science?</h3><p>Issued by IBM | Nov 2025</p></div>
+                        <a class="card-link" href="https://coursera.org/share/41a7edd04a6fbeabdcb8b8c10e1b9891" target="_blank" rel="noopener noreferrer" aria-label="Show credential: What is Data Science?">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">Meta</span>
+                        <div class="cert-text"><h3>Introduction to Front-End Development</h3><p>Issued by Meta | Oct 2025</p></div>
+                        <a class="card-link" href="https://coursera.org/share/071cd71a0acc00c69099a80418daa6b3" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Front-End Development">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+                    <li class="cert-row">
+                        <span class="badge">Meta</span>
+                        <div class="cert-text"><h3>Introduction to Back-End Development</h3><p>Issued by Meta | Oct 2025</p></div>
+                        <a class="card-link" href="https://coursera.org/share/c8f4ad6bbad079f80aa49707b6d2d2cc" target="_blank" rel="noopener noreferrer" aria-label="Show credential: Introduction to Back-End Development">Credential <span aria-hidden="true">↗</span></a>
+                    </li>
+            </ul>
         </section>
 
         <!-- ================= CONTACT ================= -->

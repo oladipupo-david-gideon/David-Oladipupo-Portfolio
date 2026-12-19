@@ -344,7 +344,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ice); outline-o
    PROJECTS + CERTIFICATIONS
    ========================================================== */
 .section { position: relative; max-width: 1200px; margin: 0 auto; padding: 140px 24px 100px; }
-.section-certs { padding: 60px 24px 140px; }
+.section-certs { padding: 40px 24px 120px; }
 .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 56px; }
 .section-head-text { display: flex; flex-direction: column; gap: 20px; }
 .section-note { margin: 0; max-width: 380px; color: var(--muted); }
@@ -369,15 +369,36 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ice); outline-o
 .card:hover::after { transform: translateX(120%); }
 @keyframes spinA { to { --a: 360deg; } }
 
-.project-card { padding: 34px; min-height: 480px; }
+.project-list { display: flex; flex-direction: column; gap: 28px; }
+.project-card { padding: 38px; gap: 32px; }
+.project-main { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.project-detail { display: flex; flex-direction: column; gap: 28px; }
+.project-story { margin: 0; display: flex; flex-direction: column; gap: 18px; }
+.project-story > div { display: grid; grid-template-columns: 84px 1fr; gap: 16px; padding-top: 18px; border-top: 1px solid rgba(190,215,255,.14); }
+.project-story > div:first-child { padding-top: 0; border-top: 0; }
+.project-story dt { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--ice); padding-top: 4px; }
+.project-story dd { margin: 0; color: var(--text); opacity: .86; }
+.stats { list-style: none; margin: 0; padding: 20px 0 0; border-top: 1px solid rgba(190,215,255,.14); display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stats strong { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3vw, 34px); line-height: 1; letter-spacing: -0.02em; background: linear-gradient(100deg, #fff, var(--ice)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stats span { display: block; margin-top: 8px; font-size: 14px; color: var(--muted-2); }
+.project-card .project-wake { flex: none; margin: 0; font-size: 14px; color: var(--muted-2); max-width: 36ch; }
+.project-card.reveal.visible:hover { transform: translateY(-4px); }
+@media (min-width: 940px) {
+    .project-card { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: start; padding: 44px; }
+}
 .cert-card { padding: 28px; gap: 16px; }
 .card-kicker { font-family: var(--display); font-weight: 700; font-size: 16px; color: #8E9CCB; transition: color .4s, transform .4s; }
 .card:hover .card-kicker { color: var(--ice); transform: translateX(6px); }
-.project-card h3 { margin: 14px 0 0; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; letter-spacing: -0.02em; }
-.project-card p { margin: 0; color: var(--muted); flex: 1; }
+.project-card h3 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1.1; letter-spacing: -0.02em; }
 .cert-card h3 { margin: 8px 0 0; font-family: var(--display); font-weight: 700; font-size: 22px; line-height: 1.2; letter-spacing: -0.01em; }
 .cert-card p { margin: 0; color: var(--muted-2); font-size: 15px; flex: 1; }
-.cert-top { display: flex; align-items: center; justify-content: space-between; }
+.cert-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(190,215,255,.16); }
+.cert-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 20px; padding: 18px 4px; border-bottom: 1px solid rgba(190,215,255,.16); transition: background .3s; }
+.cert-row:hover { background: rgba(143,211,255,.05); }
+.cert-row .badge { width: 72px; padding: 0 6px; }
+.cert-text h3 { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-family: var(--display); font-weight: 700; font-size: clamp(17px, 2vw, 21px); line-height: 1.25; letter-spacing: -0.01em; }
+.cert-text p { margin: 4px 0 0; color: var(--muted-2); font-size: 15px; }
+.cert-row .card-link { white-space: nowrap; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(190,215,255,.22); font-size: 13px; color: #CFDBF5; }
@@ -454,6 +475,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ice); outline-o
     .project-card h3 { font-size: 25px; }
 }
 
+@media (max-width: 640px) {
+    .project-story > div { grid-template-columns: 1fr; gap: 6px; }
+    .stats { gap: 10px; }
+    .cert-row { grid-template-columns: auto 1fr; }
+    .cert-row .card-link { grid-column: 2; justify-self: start; padding-top: 0; }
+}
+
 @media (max-width: 560px) {
     /* Keep the fixed nav to one slim row on phones */
     .nav-inner { padding: 8px 16px; }
@@ -463,7 +491,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ice); outline-o
 }
 
 @media (max-width: 760px) {
-    .snowflake { right: -110px; top: 110px; opacity: .45; animation: none; }
+    .snowflake { width: 300px; right: -120px; top: auto; bottom: 120px; opacity: .3; animation: none; }
     .scroll-cue { display: none; }
     .marquee-group { font-size: 34px; gap: 32px; padding-right: 32px; }
     .about { border-radius: 32px; }
